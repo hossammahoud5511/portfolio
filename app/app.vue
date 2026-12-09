@@ -5,15 +5,14 @@ import { profile as p } from '~/data/profile'
 <template>
   <main class="wrap">
     <header class="hero">
-      <pre class="sfc" aria-hidden="true"><span class="k">&lt;template&gt;</span>
-  <span class="t">&lt;Developer</span> stack="vue,nuxt" years="5" <span class="t">/&gt;</span>
-<span class="k">&lt;/template&gt;</span></pre>
+      <pre class="sfc" aria-hidden="true"><span class="k">&lt;template&gt;</span><span class="l"><span class="t">&lt;Developer</span> stack="vue,nuxt" years="5" <span class="t">/&gt;</span></span><span class="k">&lt;/template&gt;</span></pre>
       <h1>{{ p.name }}</h1>
       <p class="role">{{ p.role }} · Vue & Nuxt</p>
       <p class="lead">{{ p.summary }}</p>
       <div class="actions">
         <a class="btn" :href="`mailto:${p.email}`">Email me</a>
         <a class="btn ghost" :href="`tel:${p.phone.replace(/\s/g, '')}`">{{ p.phone }}</a>
+        <a class="btn ghost" :href="p.github" target="_blank" rel="me noopener">GitHub</a>
       </div>
     </header>
 

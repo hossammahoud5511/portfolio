@@ -3,7 +3,8 @@ export const profile = {
   role: 'Frontend Developer',
   email: 'hossammahmoud5511@gmail.com',
   phone: '+20 109 775 9151',
-  location: 'El Bagour, Monufia, Egypt',
+  github: 'https://github.com/hossammahoud5511',
+  location: 'El Bagour, Menoufia, Egypt',
   summary:
     'Frontend developer with 5+ years of JavaScript and 3+ years building Vue and Nuxt applications for banking, e-commerce and medical companies.',
   experience: [
@@ -19,7 +20,7 @@ export const profile = {
     { name: 'Trusted Pay', tag: 'Nuxt 4', text: 'Secure payment gateway integrated into banking apps, handling reliable transactions between users and financial institutions.' },
     { name: 'VYA', tag: 'Vue · Vuetify', text: 'E-commerce platform with buyer and seller flows and an admin dashboard.' },
     { name: 'Catalyst', tag: 'Internal tool', text: 'Application and web view used inside the company to streamline daily work.' },
-    { name: 'E-Detailing', tag: 'Animation', text: 'Interactive detailers with smooth animation for Novartis, Amgen, Lenovo and Orascom.' },
+    { name: 'E-Detailing', tag: 'Animation', text: 'Interactive detailers with smooth animation for global pharma and consumer-tech clients.' },
     { name: 'Elso7ab Cafe', tag: 'HTML · CSS · JS', text: 'Promotional site for a cafe with location, drinks menu and contact details.' }
   ],
   education: 'Faculty of Electronic Engineering, Menoufia University — graduated 2018',

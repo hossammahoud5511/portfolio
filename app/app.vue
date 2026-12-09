@@ -13,6 +13,7 @@ import { profile as p } from '~/data/profile'
         <a class="btn" :href="`mailto:${p.email}`">Email me</a>
         <a class="btn ghost" :href="`tel:${p.phone.replace(/\s/g, '')}`">{{ p.phone }}</a>
         <a class="btn ghost" :href="p.github" target="_blank" rel="me noopener">GitHub</a>
+        <a class="btn ghost" :href="p.linkedin" target="_blank" rel="me noopener">LinkedIn</a>
       </div>
     </header>
 
@@ -32,6 +33,10 @@ import { profile as p } from '~/data/profile'
           <h3>{{ pr.name }}</h3>
           <code>{{ pr.tag }}</code>
           <p>{{ pr.text }}</p>
+          <p v-if="pr.demo || pr.repo" class="proj-links">
+            <a v-if="pr.demo" :href="pr.demo" target="_blank" rel="noopener">Live demo</a>
+            <a v-if="pr.repo" :href="pr.repo" target="_blank" rel="noopener">Code</a>
+          </p>
         </article>
       </div>
     </section>
@@ -49,3 +54,12 @@ import { profile as p } from '~/data/profile'
     <footer>{{ p.location }} — <a :href="`mailto:${p.email}`">{{ p.email }}</a></footer>
   </main>
 </template>
+
+<style scoped>
+/* keep the hairline grid, but let empty trailing cells blend into the page instead of showing a solid block */
+.grid{background:var(--bg)}
+.proj{box-shadow:1px 1px 0 0 var(--line)}
+.proj-links{display:flex;gap:1.1rem;margin:.9rem 0 0;font-size:.9rem;font-weight:500}
+.proj-links a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.proj-links a:hover{border-bottom-color:currentColor}
+</style>
